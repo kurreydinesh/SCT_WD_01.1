@@ -1,0 +1,177 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    background:black;
+    color:white;
+}
+.navbar{
+    position:fixed;
+    top:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px 60px;
+    width:100%;
+    background:transparent;
+    transition:0.4s;
+    z-index:1000;
+}
+.navbar.scrolled{
+    background:#111;
+    box-shadow:0 3px 10px rgba(0,0,0,0.3);
+}
+.logo{
+   font-size:28px;
+   font-weight: bold;
+   color:white;
+}
+ul{
+    display:flex;
+    list-style:none;
+}
+ul li{
+    margin-left:30px;
+}
+ul li a{
+    text-decoration:none;
+    font-size: 18px;
+    color:blueviolet;
+    transition:0.4s;
+    padding:8px 15px;
+}
+ul li a:hover{
+    background:#00bcd4;
+    border-radius:8px;
+    color:red;
+}
+section{
+    padding:100px 50px;
+    min-height: 100vh;
+    scroll-margin-top: 90px;
+}
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,.5)), url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxzXjy60nT5KEQIT_XUW6oVPXvdoM7qh6nPUII-iyS0A&s=10");
+    background-position:center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    flex-direction: column;
+    color:white;
+    text-align:center;
+
+}
+
+.hero1{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,.5)), url("https://media.istockphoto.com/id/1484902508/photo/drop-in-time-fairy-lake-tree-port-renfrew-vancouver-island-bc-canada.jpg?s=612x612&w=0&k=20&c=hozFKoydEW69RWN-me3mcXPN2q09R8JYRMLGZTVTxKU=");
+    background-position:center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    flex-direction: column;
+    color:skyblue;
+    text-align:center;
+
+}
+
+.hero2{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,.5)), url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK4JH31lT0pRarLYtP5nL6M58BsufqCu5eN3TV_TJxVw&s=10");
+    background-position:center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    flex-direction: column;
+    color:deeppink;
+    text-align:center;
+
+}
+.hero3{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,.5)), url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq-Qr_tzqcmiG5dlCleVdoPj_d76OWn1etTfxB_qqXoA&s=10");
+    background-position:center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    flex-direction: column;
+    color:red;
+    text-align:center;
+
+}
+.hero h2{
+    font-size:30px;
+}
+.hero p{
+    font-size:20px;
+    margin:20px 0;
+}
+.hero1 h2{
+    font-size:30px;
+}
+.hero1 p{
+    font-size:20px;
+    margin:20px 0;
+}
+.hero2 h2{
+    font-size:30px;
+}
+.hero2 p{
+    font-size:20px;
+    margin:20px 0;
+}
+.hero3 h2{
+    font-size:30px;
+}
+.hero3 p{
+    font-size:20px;
+    margin:20px 0;
+}
+button{
+    padding:15px 30px;
+    font-size:20px;
+    background:#00bcd4;
+    color:white;
+    border:none;
+    cursor:pointer;
+    border-radius:5px;
+}
+button:hover{
+    background:#097a70;
+}
+h3{
+    margin-bottom:20px;
+    font-size:35px;
+}
+@media(max-width:500px){
+    .navbar{
+        padding:15px 30px;
+        flex-direction: column;
+    }
+    ul{
+        flex-direction: column;
+        text-align:center;
+        margin-top:15px;
+    }
+    ul li{
+        margin:10px 0;
+    }
+    .hero h2{
+        font-size:30px;
+    }
+    .hero p{
+        font-size:18px;
+    }
+}
